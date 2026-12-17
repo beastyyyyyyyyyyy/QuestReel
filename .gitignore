@@ -1,0 +1,11 @@
+*.exe
+*.pdb
+*.user
+.vs/
+bin/
+obj/
+*.log
+*.png
+*.jpg
+*.zip
+.env*
